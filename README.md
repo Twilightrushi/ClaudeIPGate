@@ -17,7 +17,19 @@ For example, if your local proxy is listening on port `10808`, set:
 property proxyurl : "http://127.0.0.1:10808"
 ```
 
-## Build
+## Build the macOS app
+
+After downloading this repository from GitHub, open Terminal and enter the project directory:
+
+```bash
+cd ~/Downloads/ClaudeIPGate
+```
+
+If you downloaded the repository as a ZIP file, the folder may be named `ClaudeIPGate-main` instead:
+
+```bash
+cd ~/Downloads/ClaudeIPGate-main
+```
 
 Compile the script into a macOS app:
 
@@ -25,7 +37,15 @@ Compile the script into a macOS app:
 osacompile -o ClaudeIPGate.app ClaudeIPGate.applescript
 ```
 
-Then open `ClaudeIPGate.app` instead of opening Claude directly.
+This creates `ClaudeIPGate.app` in the current folder. You can double-click it to run the launcher.
+
+To install the compiled app into `/Applications`, either move it manually or compile directly to that location:
+
+```bash
+osacompile -o /Applications/ClaudeIPGate.app ClaudeIPGate.applescript
+```
+
+Then open `ClaudeIPGate.app` instead of opening Claude directly. If macOS blocks it the first time, right-click the app, choose **Open**, and confirm.
 
 ## Behavior
 
